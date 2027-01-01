@@ -1,0 +1,10 @@
+.build/
+build/
+.DS_Store
+.codex/
+.venv/
+training/.venv/
+__pycache__/
+*.py[cod]
+training/data/
+training/out/
